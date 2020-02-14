@@ -1,0 +1,5 @@
+Welcome to the Keys wiki!
+hello! welcome to Keys
+http:/ touch,>
+>login:text
+>password:text+number<image::https://images.app.goo.gl/de4cTZ6TCS7JsYPv7[logo]
